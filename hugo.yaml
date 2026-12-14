@@ -1,4 +1,4 @@
-baseurl: https://WangDF-X.github.io
+baseurl: https://wangdf-x.github.io/
 languageCode: en-us
 theme: hugo-theme-stack-3.31.0
 title: 迹录
@@ -65,8 +65,8 @@ params:
         subtitle: 如果对你有帮助欢迎常来看看
         avatar:
             enabled: true
-            local: true
-            src: "img/avatar.png"
+            local: false
+            src: "/img/avatar.gif"
 
     article:
         math: true
